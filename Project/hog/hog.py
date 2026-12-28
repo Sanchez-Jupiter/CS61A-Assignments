@@ -240,6 +240,11 @@ def is_always_roll(strategy, goal=GOAL):
     """
     # BEGIN PROBLEM 7
     "*** YOUR CODE HERE ***"
+    for i in range(0, goal):
+        for j in range(0, goal):
+            if(strategy(i, j) != strategy(0, 0)):
+                return False
+    return True
     # END PROBLEM 7
 
 
