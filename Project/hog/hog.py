@@ -333,8 +333,12 @@ def boar_strategy(score, opponent_score, threshold=11, num_rolls=6):
     """This strategy returns 0 dice if Boar Brawl gives at least THRESHOLD
     points, and returns NUM_ROLLS otherwise. Ignore score and Sus Fuss.
     """
+    if(boar_brawl(score, opponent_score) >= threshold):
+        return 0
+    else :
+        return num_rolls
     # BEGIN PROBLEM 10
-    return num_rolls  # Remove this line once implemented.
+    # return num_rolls  # Remove this line once implemented.
     # END PROBLEM 10
 
 
