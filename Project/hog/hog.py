@@ -261,6 +261,13 @@ def make_averaged(original_function, times_called=1000):
     """
     # BEGIN PROBLEM 8
     "*** YOUR CODE HERE ***"
+    def average_function(*args):
+        res = 0
+        for i in range(times_called):
+            res = res + original_function(*args)
+        res = res / times_called
+        return res
+    return average_function
     # END PROBLEM 8
 
 
