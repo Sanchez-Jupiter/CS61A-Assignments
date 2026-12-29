@@ -281,6 +281,15 @@ def max_scoring_num_rolls(dice=six_sided, times_called=1000):
     """
     # BEGIN PROBLEM 9
     "*** YOUR CODE HERE ***"
+    idx = 1
+    max = 0
+    for i in range(1, 11):
+        averaged_roll_dice = make_averaged(roll_dice, times_called)
+        res = averaged_roll_dice(i, dice)
+        if(res > max):
+            max = res
+            idx = i
+    return idx
     # END PROBLEM 9
 
 
