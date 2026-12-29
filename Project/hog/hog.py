@@ -353,13 +353,17 @@ def sus_strategy(score, opponent_score, threshold=11, num_rolls=6):
     # END PROBLEM 11
 
 
-def final_strategy(score, opponent_score):
+def final_strategy(score, opponent_score, num_rolls=6):
     """Write a brief description of your final strategy.
 
     *** YOUR DESCRIPTION HERE ***
     """
     # BEGIN PROBLEM 12
-    return 6  # Remove this line once implemented.
+    if(sus_update(0, score, opponent_score) >= score + 6):
+        return 0
+    else :
+        return num_rolls
+    #return 6  # Remove this line once implemented.
     # END PROBLEM 12
 
 
